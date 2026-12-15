@@ -19,9 +19,9 @@ these are practically legendary. They don't cross the bench very often and when 
 
 Thanks for looking.
 
-![M402+M441 - Equalizer - 19555269 - 01.jpg](<M402+M441 - Equalizer - 19555269 - 01.jpg>)
-![M402+M441 - Equalizer - 19555269 - 02.jpg](<M402+M441 - Equalizer - 19555269 - 02.jpg>)
-![M402+M441 - Equalizer - 19555269 - 03.jpg](<M402+M441 - Equalizer - 19555269 - 03.jpg>)
-![M402+M441 - Equalizer - 19555269 - 04.jpg](<M402+M441 - Equalizer - 19555269 - 04.jpg>)
-![M402+M441 - Equalizer - 19555269 - 05.jpg](<M402+M441 - Equalizer - 19555269 - 05.jpg>)
-![M402+M441 - Equalizer - 19555269 - 06.jpg](<M402+M441 - Equalizer - 19555269 - 06.jpg>)
+![M402+M441 - Equalizer - 19555269 - 01.jpg](<19555269 - 01.jpg>)
+![M402+M441 - Equalizer - 19555269 - 02.jpg](<19555269 - 02.jpg>)
+![M402+M441 - Equalizer - 19555269 - 03.jpg](<19555269 - 03.jpg>)
+![M402+M441 - Equalizer - 19555269 - 04.jpg](<19555269 - 04.jpg>)
+![M402+M441 - Equalizer - 19555269 - 05.jpg](<19555269 - 05.jpg>)
+![M402+M441 - Equalizer - 19555269 - 06.jpg](<19555269 - 06.jpg>)
